@@ -3,18 +3,15 @@ Public paths, basic usage, and examples.
 #### User Module:
 
 
-***
 ##### /logout
-
-
 ***
+
 ##### /users/me
-
-
 ***
+
 ##### /users
-
 ***
-##### /users/me/delete
 
+##### /users/me/delete
+***
 TODO: fix this route
