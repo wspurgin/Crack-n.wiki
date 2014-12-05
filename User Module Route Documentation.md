@@ -1,7 +1,7 @@
 # Route Documentation
 Public paths, basic usage, and examples.
 
-## User Module
+  ## User Module
 
-### '/logout'
+    ### '/logout'
 
