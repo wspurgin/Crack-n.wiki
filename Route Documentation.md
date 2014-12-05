@@ -4,3 +4,9 @@ Public paths, basic usage, and examples.
 
 ##### '/logout'
 
+##### '/users/me'
+
+##### '/users'
+
+##### '/users/me/delete'
+TODO: fix this route
