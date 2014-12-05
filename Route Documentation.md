@@ -1,9 +1,9 @@
 Public paths, basic usage, and examples.
 
-### User:
+### **User**:
 ***
 
-##### /logout
+##### **/logout**
 
 ##### /users/me
 
