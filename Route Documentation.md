@@ -1,6 +1,6 @@
 Public paths, basic usage, and examples.
 
-#### User:
+### User:
 ***
 
 ##### /logout
@@ -14,18 +14,18 @@ Public paths, basic usage, and examples.
 TODO: fix this route
 
 
-#### Activity Monitor:
+### Activity Monitor:
 ***
 
-#### Message Board:
+### Message Board:
 ***
 
-#### Phase:
+### Phase:
 ***
 
-#### Task:
+### Task:
 ***
 
-#### Project:
+### Project:
 ***
 
