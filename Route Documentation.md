@@ -1,12 +1,12 @@
 Public paths, basic usage, and examples.
 
-#### User Module:
+***#### User Module:
 
-##### '/logout'
+##### /logout
 
-##### '/users/me'
+##### /users/me
 
-##### '/users'
+##### /users
 
-##### '/users/me/delete'
+##### /users/me/delete
 TODO: fix this route
