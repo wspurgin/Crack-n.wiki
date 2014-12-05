@@ -14,5 +14,7 @@ Public paths, basic usage, and examples.
 ***
 ##### /users
 
+***
 ##### /users/me/delete
+
 TODO: fix this route
