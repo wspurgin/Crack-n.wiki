@@ -2,10 +2,16 @@ Public paths, basic usage, and examples.
 
 #### User Module:
 
+
+***
 ##### /logout
 
+
+***
 ##### /users/me
 
+
+***
 ##### /users
 
 ##### /users/me/delete
