@@ -1,6 +1,6 @@
 Public paths, basic usage, and examples.
 
-#### User Module:
+#### User:
 ***
 
 ##### /logout
