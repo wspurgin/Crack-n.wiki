@@ -1,6 +1,6 @@
-**_Table of Contents_**
+**Table of Contents**
 -------------------------------------------
-Public paths, basic usage, and examples.
+__Public paths, basic usage, and examples.__
 
 ##### User
 
