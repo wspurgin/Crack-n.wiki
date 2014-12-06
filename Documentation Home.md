@@ -1,5 +1,6 @@
 
-####Table of Contents:
+####Table of Contents
+***
 REST routes, basic usage, and examples for all Crack-n modules.
 
 ###### [User](https://github.com/wspurgin/Crack-n/wiki/User)
