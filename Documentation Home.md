@@ -1,40 +1,17 @@
+###Table of Contents
+===
 Public paths, basic usage, and examples.
-###    **User**:
-***
 
-##### /logout
+##### User
 
-##### /users/me
+##### Activity Monitor
 
-##### /users
+##### Message Board
 
-##### /users/me/delete
+##### Phase
 
+##### Task
 
+##### Project
 
-TODO: fix this route
-
-
-### **Activity Monitor:**
-***
-
-
-
-### **Message Board:**
-***
-
-
-
-### **Phase:**
-***
-
-
-
-### **Task:**
-***
-
-
-
-### **Project:**
-***
 
