@@ -1,6 +1,6 @@
 
 ####Table of Contents:
-RESTful API paths, usage, and examples.
+REST API paths, usage, and examples.
 
 ###### [User](https://github.com/wspurgin/Crack-n/wiki/User)
 
