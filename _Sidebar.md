@@ -1,1 +1,1 @@
-_Let's get Crack'n!_
+Let's get Crack'n!
