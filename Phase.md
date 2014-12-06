@@ -7,6 +7,6 @@
 
 #####get /projects/:project_id/phases/:phase_id
 
-#####get /projects/:project_id/phases/:phase_id
+#####put /projects/:project_id/phases/:phase_id
 
-#####get /projects/:project_id/phases/:phase_id
+#####delete /projects/:project_id/phases/:phase_id
