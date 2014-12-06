@@ -13,7 +13,7 @@ REST routes, basic usage, and examples for all Crack-n modules.
 
 ###### [Task] (https://github.com/wspurgin/Crack-n/wiki/Task)
 
-###### [Activity Monitor] (https://github.com/Crack-n/wiki/Activity-Monitor)
+###### [Activity Log] (https://github.com/wspurgin/Crack-n/wiki/Activity-Log)
 
 
 
