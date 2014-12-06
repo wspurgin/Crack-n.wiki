@@ -1,6 +1,6 @@
 
 ####Table of Contents:
-REST paths, basic usage, and examples for the following modules.
+REST paths, basic usage, and examples for all Crack-n modules.
 
 ###### [User](https://github.com/wspurgin/Crack-n/wiki/User)
 
