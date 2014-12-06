@@ -1,17 +1,18 @@
 **Table of Contents:**
 -------------------------------------------
-Public paths, basic usage, and examples.
+_Public paths, basic usage, and examples._
 
 ###### [User](https://github.com/wspurgin/Crack-n/wiki/User)
 
-###### Activity Monitor
+###### [Project] (https://github.com/wspurgin/Crack-n/wiki/Project)
 
-###### Message Board
+###### [Message Board] (https://github.com/wspurgin/Crack-n/wiki/Message-Board)
 
-###### Phase
+###### [Phase] (https://github.com/wspurgin/Crack-n/wiki/Phase)
 
-###### Task
+###### [Task] (https://github.com/wspurgin/Crack-n/wiki/Task)
 
-###### Project
+###### [Activity Monitor] (https://github.com/wspurgin/Crack-n/wiki/Activity-Monitor)
+
 
 
