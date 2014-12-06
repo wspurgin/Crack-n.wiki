@@ -1,4 +1,6 @@
-####User Route Documentation
+*The User module stores account information and validations.*
+
+####Route Documentation
 ***
 
 #####get /logout
