@@ -1,7 +1,7 @@
 ####About the User Module
 ***
 
-Stores account information, and also handles user validations, lookup, login, and deletion.
+Stores account information (i.e. account name, email, etc.), and also handles user validations, lookup, login, and deletion.
 
 ####Route Documentation
 ***
