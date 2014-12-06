@@ -1,6 +1,6 @@
 
 ###Table of Contents:
-Public paths, basic usage, and examples.
+_Public paths, basic usage, and examples._
 
 ###### [User](https://github.com/wspurgin/Crack-n/wiki/User)
 
