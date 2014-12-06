@@ -1,1 +1,1 @@
-Crack'n Docs: Let's get Crack'n!
+Let's get Crack'n! 
