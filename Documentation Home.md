@@ -1,6 +1,6 @@
 
 ####Table of Contents:
-REST paths, usage, and examples.
+REST paths, basic usage, and examples.
 
 ###### [User](https://github.com/wspurgin/Crack-n/wiki/User)
 
