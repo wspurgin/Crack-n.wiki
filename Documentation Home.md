@@ -1,4 +1,4 @@
-**Table of Contents**
+**_Table of Contents_**
 -------------------------------------------
 Public paths, basic usage, and examples.
 
