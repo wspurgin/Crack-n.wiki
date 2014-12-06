@@ -1,6 +1,18 @@
-####User Documentation
-Stores user information and validations.
+####User Route Documentation
+***
 
+#####get /logout
 
-###### Routes
----
+#####get /users/me
+
+#####put /users/me
+
+#####post /reset/:token
+
+#####post /change
+
+#####get /users/
+
+#####get /auth/.../
+
+#####post /users/me/delete
