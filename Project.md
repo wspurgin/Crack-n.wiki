@@ -1,7 +1,7 @@
 ####About the Project Module
 ***
+Holds all project information (i.e. team-members, owner id, etc.), and also handles adding and removing team-members.
 
-Holds all the data and sub-modules associated with any single Crack-n project.
 ####Route Documentation
 ***
 
