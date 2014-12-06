@@ -1,7 +1,7 @@
 ####About the Phase Module
 ***
 
-A sub-module of Project that stores information associated with Phases (i.e. start and end dates, how much is completed, Tasks), and also handles Phase creation.
+A sub-module of Project that stores Phase information (i.e. start and end dates, percentage completed, and Tasks), and also handles Phase creation. Phases are constituted by Tasks, and there can be multiple Tasks associated with a given Phase.
 
 
 ####Route Documentation
