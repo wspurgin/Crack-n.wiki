@@ -1,1 +1,1 @@
-Crack'n Wiki 
+_Let's get Crack'n!_
