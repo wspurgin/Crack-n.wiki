@@ -1,4 +1,6 @@
-*The User module stores account information and validations.*
+####About the User Module
+
+Stores account information and validations.
 
 ####Route Documentation
 ***
