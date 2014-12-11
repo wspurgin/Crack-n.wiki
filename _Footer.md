@@ -1,0 +1,1 @@
+Visit the [Crack'n app](http://54.69.211.217/#!/) and tell us what you think! If you find a bug, report it here in the [issues](https://github.com/wspurgin/Crack-n/issues)
