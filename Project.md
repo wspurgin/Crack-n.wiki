@@ -117,7 +117,7 @@ Changes a user's permission level using a permission string passed in an applica
 
 ***
 
-#####delete '/projects/:project_id/members'
+#####delete '/projects/:project_id/members/member_id'
 
 Removes a member from the project's member list.  
 
