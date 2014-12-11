@@ -8,7 +8,7 @@ If you don't have an account, simply click on "Get Crack'n!" on the middle of th
 
 Fill out the form as requested then click Sign up
 
-After you signup , make sure to check your email for activation link to activate your account.
+After you signup , make sure to check your email for an activation link to activate your account.
 
 ## Edit Account
 Click on your user name on the header (top right) to access your "My Account Page"
@@ -28,7 +28,7 @@ Can View only, Write on Message Board
 ## Add Phases/Tasks
 After you have created the project successfully and added members to the project, you should start the project by adding Phases; Phases are like milestones and they contain Tasks which can be assigned to specific team members.
 
-After the assigned member completes the task, he or she can click on the green check mark next to that task to mark it "Complete"
+After the task is complete, click on the green check mark next to that task to mark it "Complete"
 
 ## Message Board
 Our Message board syncs automatically between other users in the projects (whether they were on Web or Android) and updates the message board with the latest message sent to the project. "Communication is the Key to successful projects!"
