@@ -36,7 +36,7 @@ Changes the attributes of the current user.  Takes an application/json put reque
 ######_Request:_ 
 `{
 "name" : "John Doe",
-"email" : "johnyd@gmail.net",
+"email" : "johnd@gmail.net",
 "username" : "JohnD23"
 }`
 
@@ -51,7 +51,7 @@ Changed an existing user's password.  Takes an application/json put request that
 
 ######_Request:_
 `{
-"email" : "johnyd@gmail.net",
+"email" : "johnd@gmail.net",
 "password" : "secretpassword",
 "newPassword" : "newsecret",
 "confirmNewPassword" : "newsecret"
