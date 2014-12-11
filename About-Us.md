@@ -1,0 +1,17 @@
+# The App
+
+***
+
+Crack'n was an answer to simple project management app problem. There were none. All of them were very feature heavy and rich. While that's useful in business settings or highly organized groups, it's not so great for college kids who just want a simple way to manage a group project. Enter Crack'n. It's principal design goal was "simplicity", it is targeted for college students trying to manage their projects.
+
+# The Team
+
+***
+
+## Al
+## Anna
+## Nick
+## Nigel
+## Tyler
+## Willio
+## Willis
