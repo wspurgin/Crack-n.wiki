@@ -26,7 +26,7 @@ Creates a new Project using Project _name_, _startDate_, _endDate_, _owner_, and
 ######_Request:_ 
 
 `{
-"name" : "Chem Lab 2",
+"name" : "Chem Lab Group 2",
 "startDate" : "2014-12-11T04:55:00.723Z",
 "endDate" : "2014-12-24T05:00:00.723Z",
 "owner" : "John Doe",
