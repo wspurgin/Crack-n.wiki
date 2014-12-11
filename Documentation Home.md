@@ -1,7 +1,7 @@
 
 ####Table of Contents
 ***
-Public REST routes, basic usage, and examples for all Crack-n modules.
+Public ExpressJS routes, basic usage, and examples for all Crack-n modules.
 
 ###### [User](https://github.com/wspurgin/Crack-n/wiki/User)
 
