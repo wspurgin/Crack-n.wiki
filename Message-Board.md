@@ -19,7 +19,7 @@ Returns all messages associated with project_id parameter.
 
 ######_Response:_ 
 
-`An array of json message objects
+`Array of json message objects
 
 ***
 
