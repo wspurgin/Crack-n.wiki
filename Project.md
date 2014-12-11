@@ -15,7 +15,7 @@ Returns a json object array of all projects associated with the logged in user.
 
 ######_Response:_ 
 
-`Project json object array`
+`Array of Project json objects`
 
 ***
 
