@@ -7,34 +7,34 @@ Sub-module of Project that handles message posting and storage.  There is 1 asso
 
 #####get '/projects/:project_id/messages'
 
+Returns all messages associated with project_id parameter.
 
 ######_In Use:_
 
-``
+`/projects/548923a4f018a94b26f54cae/messages`
 
 ######_Request:_ 
 
-``
+`null`
 
 ######_Response:_ 
 
-``
+`An array of json message objects
 
 ***
 
 #####post '/projects/:project_id/messages'
 
-
-######_In Use:_
-
-``
+Adds a new message to the project associated with project_id parameter.
 
 ######_Request:_ 
 
-``
+`{ "user_id" : "54892339f018a94b26f54cad",
+"username" : "PacoPicaso",
+"body" : "Hey guys, whatsup" }`
 
 ######_Response:_ 
 
-``
+`HTTP status code 200: <message json>`
 
 ***
