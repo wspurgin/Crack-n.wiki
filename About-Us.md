@@ -15,3 +15,8 @@ Crack'n was an answer to simple project management app problem. There were none.
 ## Tyler
 ## Willio
 ## Willis
+Will Spurgin
+Class of 2016 Southern Methodist University, BS in Computer Science
+will.spurgin@gmail.com
+Likes: Music, *Properly* formatted code, dogs
+Dislikes: *Improperly* formatted code, broken code getting pushed to GitHub :octocat:, Willio :wink: 
