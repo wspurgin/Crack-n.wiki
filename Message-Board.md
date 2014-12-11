@@ -7,7 +7,7 @@ Sub-module of Project that handles message posting and storage.  There is 1 asso
 
 #####get '/projects/:project_id/messages'
 
-Returns all messages associated with project_id parameter.
+Returns all messages associated with the project_id parameter.
 
 ######_In Use:_
 
@@ -25,7 +25,7 @@ Returns all messages associated with project_id parameter.
 
 #####post '/projects/:project_id/messages'
 
-Adds a new message to the project associated with project_id parameter.
+Adds a new message to the project associated with the project_id parameter.
 
 ######_Request:_ 
 
