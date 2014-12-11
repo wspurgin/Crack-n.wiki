@@ -5,18 +5,106 @@ Holds all project information (i.e. team-members, owner id, etc.), and also hand
 ####Route Documentation
 ***
 
-#####get /projects
+#####get '/projects'
 
-#####post /projects
 
-#####get /projects/:project_id
+######_Request:_ 
 
-#####put /projects/:project_id
+``
 
-#####delete /projects/:project_id
+######_Response:_ 
 
-#####post /projects/:project_id/members
+``
 
-#####put /projects/:project_id/members
+***
 
-#####delete /projects/:project_id/members
+#####post '/projects'
+
+
+######_Request:_ 
+
+``
+
+######_Response:_ 
+
+``
+
+***
+
+#####get '/projects/:project_id'
+
+
+######_Request:_ 
+
+``
+
+######_Response:_ 
+
+``
+
+***
+
+#####put '/projects/:project_id'
+
+
+######_Request:_ 
+
+``
+
+######_Response:_ 
+
+``
+
+***
+
+#####delete '/projects/:project_id'
+
+
+######_Request:_ 
+
+``
+
+######_Response:_ 
+
+``
+
+***
+
+#####post '/projects/:project_id/members'
+
+
+######_Request:_ 
+
+``
+
+######_Response:_ 
+
+``
+
+***
+
+#####put '/projects/:project_id/members'
+
+
+######_Request:_ 
+
+``
+
+######_Response:_ 
+
+``
+
+***
+
+#####delete '/projects/:project_id/members'
+
+
+######_Request:_ 
+
+``
+
+######_Response:_ 
+
+``
+
+***
