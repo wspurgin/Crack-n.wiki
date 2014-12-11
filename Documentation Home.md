@@ -1,7 +1,7 @@
 
 ####Table of Contents
 ***
-Public Express JS routes, basic usage, and examples for all Crack-n modules.
+Public Express JS routes, basic usage, and examples for commonly used functions in all Crack-n modules.
 
 ###### [User](https://github.com/wspurgin/Crack-n/wiki/User)
 
