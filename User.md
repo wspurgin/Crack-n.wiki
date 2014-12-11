@@ -31,7 +31,7 @@ Returns a json object containing the current user's information.  Takes an empty
 
 #####put '/users/me'
 
-Changes the attributes of the current user.  Takes an application/json put request that contains the updated _name_, _email_, and _username_ members.
+Changes the attributes of the current user.  Takes an application/json put request that contains an updated _name_, _email_, and _username_ members.
 
 ######_Request:_ 
 `{
