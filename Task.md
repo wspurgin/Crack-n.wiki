@@ -7,6 +7,7 @@ Stores Task information (i.e. a title, description, assignee, due date, etc.), a
 
 #####get /projects/:project_id/phases/:phase_id/tasks
 
+Returns all tasks associated with the project_id and phase_id parameters.
 
 ######_In Use:_
 
