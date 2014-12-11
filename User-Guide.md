@@ -1,7 +1,7 @@
 #User Guide
 
 ## Login
-To log in, simply put you Eamil/Password then click Login
+To log in, simply put you Email/Password then click Login
 
 ## Sign Up
 If you don't have an account, simply click on "Get Crack'n!" on the middle of the page
