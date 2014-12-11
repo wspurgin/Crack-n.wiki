@@ -123,6 +123,6 @@ Removes a member from the project's member list.
 
 ######_TODO_: 
 
-Verify that this route works, because I remember Anna saying it doesn't.  Upon looking at it more thoroughly, it seems that 1) the function expects the member_id to be passed as a parameter, but the route doesn't include a ":member_id".  Notice how the project_id parameter is included in the route:  "/:project_id" And 2) the admin authentication doesn't work as intended. The .exec only takes place _after_ the .update has occurred on the Project Database– for it to work correctly it has to happen before.
+Verify that this route works, because I remember Anna saying it doesn't.  Upon looking at the function thoroughly, it seems that 1) the removeMember function in custom/server/controller/project.js expects the member_id to be passed as a parameter, but the route doesn't include a ":member_id".  Notice how the project_id parameter is included in the route:  "/:project_id"; this is how member_id would have to be to be if it's a parameter, but its not. And 2) the admin authentication doesn't work as intended. The .exec only takes place _after_ the .update has occurred on the Project Database– for it to work correctly the authentication has to happen before the update query.
 
 ***
