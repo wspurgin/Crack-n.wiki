@@ -31,7 +31,7 @@ After you have created the project successfully and added members to the project
 After the assigned member completes the task, he or she can click on the green check mark next to that task to mark it "Complete"
 
 ## Message Board
-Our Message board syncs automatically between other users in the projects (wither they were on Web or Android) and updates the message board with the latest message sent to the project. "Communication is the Key to successful projects!"
+Our Message board syncs automatically between other users in the projects (whether they were on Web or Android) and updates the message board with the latest message sent to the project. "Communication is the Key to successful projects!"
 
 ## View Your Projects
 To view your current project and their progress, simply click on "View My Projects" button on the header.
