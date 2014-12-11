@@ -20,4 +20,5 @@ Class of 2016 Southern Methodist University, BS in Computer Science
 will.spurgin@gmail.com
 
 Likes: Music, *Properly* formatted code, dogs
+
 Dislikes: *Improperly* formatted code, broken code getting pushed to GitHub :octocat:, Willio :wink: 
