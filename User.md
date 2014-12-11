@@ -9,7 +9,7 @@ Stores account information (i.e. account name, email, etc.), and also handles us
 #####get '/logout'
 Calls NodeJS Passport function logout(), which terminates user login session. Redirects user to root path, the logged-out homescreen.  Takes an empty get request. 
 
-######_Example usage:_
+######_In Use:_
 
 `<a href="/logout" Log out>`
 
@@ -66,9 +66,13 @@ Changed an existing user's password.  Takes an application/json put request that
 
 Search for a user using a regex of a username or email.  Takes a query containing the substring, and returns an array of json objects.
 
-######_Example usage:_
+######_In Use:_
 
 `http://localhost:3000/users?q=pab`
+
+######_Request:_
+
+`null`
 
 ######_Response:_
 
