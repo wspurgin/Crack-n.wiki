@@ -36,4 +36,4 @@ woconnor@smu.edu
 
 Likes: Basketball, MEAN stack application development, cigars and scotch
 
-Dislikes: Willis
+Dislikes: Willis (no winky face)
