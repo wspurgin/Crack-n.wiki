@@ -9,11 +9,14 @@ Crack'n was an answer to simple project management app problem. There were none.
 ***
 
 ## Al
-Class of 2015 Southern Methodist University, BS in Computer Science (Security Specialization)
+Almuthna (Al) Aloqla, Class of 2015 Southern Methodist University, BS in Computer Science (Security Specialization).
+
 aaloqla@smu.edu
 
 Likes: Scuba Diving, Photography, Coding with Style!
+
 "The Only Limitation Is Your Imagination"
+
 ## Anna
 ## Nick
 ## Nigel
