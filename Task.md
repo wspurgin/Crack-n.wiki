@@ -7,12 +7,102 @@ Stores Task information (i.e. a title, description, assignee, due date, etc.), a
 
 #####get /projects/:project_id/phases/:phase_id/tasks
 
+
+######_In Use:_
+
+``
+
+######_Request:_ 
+
+``
+
+######_Response:_ 
+
+``
+
+***
+
 #####post /projects/:project_id/phases/:phase_id/tasks
+
+
+######_In Use:_
+
+``
+
+######_Request:_ 
+
+``
+
+######_Response:_ 
+
+``
+
+***
 
 #####get /projects/:project_id/phases/:phase_id/tasks/:task_id
 
+
+######_In Use:_
+
+``
+
+######_Request:_ 
+
+``
+
+######_Response:_ 
+
+``
+
+***
+
 #####put /projects/:project_id/phases/:phase_id/tasks/:task_id
+
+
+######_In Use:_
+
+``
+
+######_Request:_ 
+
+``
+
+######_Response:_ 
+
+``
+
+***
 
 #####delete /projects/:project_id/phases/:phase_id/tasks/:task_id
 
+
+######_In Use:_
+
+``
+
+######_Request:_ 
+
+``
+
+######_Response:_ 
+
+``
+
+***
+
 #####put /projects/:project_id/phases/:phase_id/tasks/:task_id/complete
+
+
+######_In Use:_
+
+``
+
+######_Request:_ 
+
+``
+
+######_Response:_ 
+
+``
+
+***
