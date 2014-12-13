@@ -19,6 +19,13 @@ Likes: Scuba Diving, Photography, Coding with Style!
 
 ## Anna
 ## Nick
+Class of 2016 Southern Methodist University, BA in Computer Science
+nigelgilbert@sbcglobal.net
+
+Likes: Philosophy books, the beach, fun coding projects.
+
+"The true method of knowledge is experiment"
+
 ## Nigel
 ## Tyler
 ## Willis
